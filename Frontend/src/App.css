@@ -1850,3 +1850,33 @@ footer {
     padding: 13px;
   }
 }
+
+/* ===== ROUTER NAV ===== */
+.nav-page { display: inline-block; border: 0; background: transparent; color: #e1ecd9; font-size: 13px; font-weight: 700; cursor: pointer; padding: 4px 0; text-decoration: none; transition: color .18s; }
+.nav-page:hover { color: #e9d46a; }
+.nav-page.active { color: #e2c657; border-bottom: 2px solid #e2c657; }
+.nav-overlay { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.35); }
+/* ===== FOOTER ===== */
+.site-footer { background: #0d2e16; color: #c5d9b8; padding: 44px 0 0; margin-top: 60px; }
+.footer-inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; padding-bottom: 32px; }
+.footer-brand p { margin: 10px 0 0; color: #8aad77; font-size: 13px; line-height: 1.7; max-width: 320px; }
+.footer-links { display: flex; flex-direction: column; gap: 12px; }
+.footer-link { color: #9fc48a; font-size: 13px; font-weight: 600; text-decoration: none; transition: color .18s; }
+.footer-link:hover { color: #e2c657; }
+.footer-contact p { margin: 0 0 6px; font-size: 13px; }
+.footer-phone { color: #e2c657; font-size: 14px; font-weight: 700; text-decoration: none; }
+.footer-bottom { border-top: 1px solid #1e4a28; padding: 14px 0; font-size: 12px; color: #6a8a60; }
+/* ===== PAGE WRAPPER ===== */
+.page-main { min-height: calc(100vh - 74px); }
+/* ===== PAGE HERO (mini) ===== */
+.page-hero { background: linear-gradient(120deg, #0d351d, #1b5a30 55%, #154525); color: #fff; padding: 48px 0 44px; }
+.page-hero__eyebrow { display: inline-block; color: #bddd81; font-size: 11px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; margin-bottom: 12px; }
+.page-hero h1 { margin: 0 0 12px; font-family: 'Playfair Display', serif; font-size: clamp(32px, 4vw, 52px); letter-spacing: -1.5px; line-height: 1.15; }
+.page-hero p { margin: 0; color: #d8ecd3; font-size: 16px; line-height: 1.7; max-width: 640px; }
+/* ===== MOBILE ===== */
+@media (max-width: 760px) {
+  .nav-links { display: none; flex-direction: column; position: fixed; top: 74px; left: 0; right: 0; background: #123f22; padding: 20px 24px 28px; gap: 18px; z-index: 50; box-shadow: 0 12px 28px #00000044; }
+  .nav-links.open { display: flex; }
+  .mobile-menu { display: flex; }
+  .footer-inner { grid-template-columns: 1fr; gap: 28px; }
+}

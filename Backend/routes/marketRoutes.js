@@ -5,6 +5,7 @@ const {
   getMarkets,
   updateMarket,
   deleteMarket,
+  setRate,
 } = require("../controllers/marketController");
 
 const authMiddleware = require("../middleware/authMiddleware");
@@ -16,4 +17,7 @@ router.get("/", getMarkets);
 router.put("/:id", authMiddleware, updateMarket);
 router.delete("/:id", authMiddleware, deleteMarket);
 
-module.exports = router;
+// NEW: Admin rate update endpoint
+router.put("/:id/rate", authMiddleware, setRate);
+
+module.exports = router;

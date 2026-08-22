@@ -1,0 +1,29 @@
+.about-page { background: #f5f0df; }
+.about-section { padding: 60px 0; background: #fff; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.about-who, .about-mission { padding: 32px; border-radius: 20px; border: 1px solid #e3eadf; background: linear-gradient(180deg,#fbfdf8,#f5faef); }
+.about-tag { font-size: 36px; display: block; margin-bottom: 12px; }
+.about-who h2, .about-mission h2 { font-size: 26px; letter-spacing: -.6px; color: #1a3d24; margin: 0 0 12px; }
+.about-who p, .about-mission p { color: #5f7265; line-height: 1.8; margin: 0; font-size: 15px; }
+.founder-section { padding: 60px 0; background: linear-gradient(135deg, #0d351d, #1b5a30); }
+.founder-card { display: flex; gap: 40px; align-items: flex-start; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); border-radius: 24px; padding: 40px; }
+.founder-avatar { flex-shrink: 0; width: 90px; height: 90px; border-radius: 24px; background: linear-gradient(135deg, #e9c855, #f0a830); color: #183d23; font-size: 28px; font-weight: 800; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,.3); }
+.founder-label { display: block; color: #bddd81; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 8px; }
+.founder-info h2 { color: #fff; font-size: 30px; letter-spacing: -.8px; margin: 0 0 12px; }
+.founder-meta { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 16px; }
+.founder-meta span { color: #c5deb1; font-size: 14px; }
+.founder-phone { color: #e9c855; font-size: 14px; font-weight: 700; text-decoration: none; }
+.founder-info p { color: #c0d9b5; line-height: 1.8; margin: 0; font-size: 15px; max-width: 640px; }
+.values-section { padding: 60px 0; background: #f5f0df; }
+.values-title { text-align: center; font-size: 32px; letter-spacing: -.8px; color: #1a3d24; margin: 0 0 36px; }
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.value-card { background: #fff; border: 1px solid #dce8d3; border-radius: 20px; padding: 28px; box-shadow: 0 8px 24px #143b1a08; transition: transform .2s ease, box-shadow .2s ease; }
+.value-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px #143b1a14; }
+.value-icon { font-size: 36px; display: block; margin-bottom: 14px; }
+.value-card h3 { color: #1c3d25; font-size: 20px; margin: 0 0 10px; }
+.value-card p { color: #5f7265; line-height: 1.75; margin: 0; font-size: 14px; }
+.about-cta { padding: 52px 0; background: linear-gradient(90deg, #e9c855, #f0a830); text-align: center; }
+.about-cta p { color: #183d23; font-size: 18px; font-weight: 600; margin: 0 0 20px; }
+.about-cta-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 999px; background: #183d23; color: #e9c855; font-size: 14px; font-weight: 700; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+.about-cta-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } .founder-card { flex-direction: column; gap: 24px; padding: 24px; } .values-grid { grid-template-columns: 1fr; } }

@@ -27,6 +27,14 @@ const marketSchema = new mongoose.Schema(
       required: true,
     },
 
+    // Admin-editable rate multiplier (default 1 = no change)
+    rate: {
+      type: Number,
+      default: 1,
+      required: true,
+      min: 0.01,
+    },
+
     vehiclesIn: {
       type: Number,
       default: 0,

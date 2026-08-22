@@ -1,0 +1,36 @@
+.pd-page { background: #f5f0df; min-height: 100vh; padding: 40px 0 80px; }
+.pd-loading { min-height: 50vh; display: grid; place-items: center; font-size: 18px; color: #6a8060; }
+.pd-back { border: 0; background: transparent; color: #3d7a2e; font-size: 14px; font-weight: 700; cursor: pointer; margin-bottom: 28px; padding: 0; display: inline-flex; align-items: center; gap: 6px; transition: color .18s; }
+.pd-back:hover { color: #1a3d24; }
+.pd-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: start; }
+.pd-images { position: sticky; top: 20px; }
+.pd-main-img { border-radius: 20px; overflow: hidden; background: linear-gradient(180deg, #f0f8e9, #d9edbb); border: 1px solid #dce8d3; box-shadow: 0 12px 32px #143b1a10; aspect-ratio: 4/3; display: grid; place-items: center; }
+.pd-main-img img { width: 100%; height: 100%; object-fit: cover; }
+.pd-img-placeholder { font-size: 80px; }
+.pd-thumbnails { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.pd-thumb { border: 2px solid #dce8d3; border-radius: 10px; overflow: hidden; width: 72px; height: 56px; cursor: pointer; background: none; padding: 0; transition: border-color .18s; }
+.pd-thumb.active { border-color: #3d7a2e; }
+.pd-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.pd-info { display: flex; flex-direction: column; gap: 20px; }
+.pd-brand { display: inline-block; padding: 5px 12px; border-radius: 999px; background: #e8f5dc; color: #3d6b32; font-size: 11px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; }
+.pd-info h1 { font-size: 34px; letter-spacing: -1px; color: #1a3d24; margin: 0; font-family: 'Playfair Display', serif; }
+.pd-category { display: inline-block; padding: 4px 10px; border-radius: 6px; background: #f0f4ea; color: #5a7850; font-size: 12px; font-weight: 600; }
+.pd-section { background: #fff; border: 1px solid #dce8d3; border-radius: 16px; padding: 22px; }
+.pd-section h2 { font-size: 16px; color: #1a3d24; margin: 0 0 10px; font-weight: 700; }
+.pd-section p { color: #5f7265; line-height: 1.8; margin: 0; font-size: 14px; white-space: pre-wrap; }
+.pd-section--why { border-left: 4px solid #e9c855; background: #fffdf2; }
+.pd-section--how { border-left: 4px solid #4a9640; background: #f2fded; }
+.pd-qa-section { margin-top: 48px; }
+.pd-qa-section h2 { font-size: 26px; letter-spacing: -.6px; color: #1a3d24; margin: 0 0 20px; }
+.pd-qa-list { display: flex; flex-direction: column; gap: 8px; }
+.pd-qa-item { border-radius: 14px; overflow: hidden; border: 1px solid #e2ead8; background: #f9fdf6; }
+.pd-qa-q { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; width: 100%; padding: 14px 18px; border: 0; background: transparent; color: #2d4f26; font-size: 14px; font-weight: 500; line-height: 1.55; text-align: left; cursor: pointer; transition: background .18s; }
+.pd-qa-q:hover { background: #f0f9e8; }
+.pd-qa-q.is-open { background: #e8f8da; color: #1b4019; font-weight: 600; }
+.pd-qa-icon { flex-shrink: 0; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: #d9edca; color: #3a6e2d; font-size: 18px; font-weight: 700; }
+.pd-qa-answer { padding: 14px 18px 18px; border-top: 1px solid #d9eccc; background: #f2fded; color: #3a5e34; font-size: 14px; line-height: 1.8; white-space: pre-wrap; }
+.pd-cta { margin-top: 48px; text-align: center; padding: 36px; background: linear-gradient(135deg, #0d351d, #1b5a30); border-radius: 22px; }
+.pd-cta p { color: #c5deb1; font-size: 16px; margin: 0 0 18px; }
+.pd-cta-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 28px; border-radius: 999px; background: #e9c855; color: #183d23; font-size: 14px; font-weight: 700; text-decoration: none; transition: transform .18s, box-shadow .18s; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.pd-cta-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+@media (max-width: 768px) { .pd-grid { grid-template-columns: 1fr; } .pd-images { position: static; } .pd-info h1 { font-size: 26px; } }

@@ -1,0 +1,229 @@
+.market-page {
+  width: 100%;
+}
+
+.market-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.market-page-header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.market-page-header p {
+  color: #6b7280;
+}
+
+.add-market-button {
+  background: #65a30d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.add-market-button:hover {
+  background: #4d7c0f;
+}
+
+.market-table-container {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.market-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.market-table th {
+  text-align: left;
+  padding: 16px;
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.market-table td {
+  padding: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.market-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.market-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.price {
+  font-weight: 600;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button,
+.delete-button {
+  border: none;
+  border-radius: 6px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-button {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.edit-button:hover {
+  background: #dbeafe;
+}
+
+.delete-button {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.delete-button:hover {
+  background: #fee2e2;
+}
+
+@media (max-width: 700px) {
+  .market-page-header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .add-market-button {
+    width: 100%;
+  }
+}
+/* =========================
+   DELETE MODAL
+========================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+  z-index: 1000;
+}
+
+.delete-modal {
+  width: 100%;
+  max-width: 450px;
+
+  background: #ffffff;
+  border-radius: 12px;
+
+  padding: 28px;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.delete-modal h2 {
+  margin-bottom: 10px;
+  font-size: 21px;
+}
+
+.delete-modal > p {
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.delete-market-info {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 14px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  margin-bottom: 24px;
+}
+
+.delete-market-info strong {
+  color: #111827;
+}
+
+.delete-market-info span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-cancel-button,
+.modal-delete-button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 16px;
+
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.modal-cancel-button {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.modal-cancel-button:hover {
+  background: #e5e7eb;
+}
+
+.modal-delete-button {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.modal-delete-button:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 500px) {
+  .delete-modal {
+    padding: 22px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-cancel-button,
+  .modal-delete-button {
+    width: 100%;
+  }
+}

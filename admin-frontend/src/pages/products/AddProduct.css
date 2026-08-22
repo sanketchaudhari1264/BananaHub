@@ -1,0 +1,33 @@
+.add-product-page { max-width: 1000px; }
+.add-product-header { margin-bottom: 28px; }
+.add-product-header h1 { font-size: 26px; letter-spacing: -.6px; color: #1a3d24; margin: 0 0 6px; }
+.add-product-header p { color: #6a8060; margin: 0; font-size: 14px; }
+.product-error { margin-bottom: 20px; padding: 14px 18px; border-radius: 10px; background: #fff0f0; border: 1px solid #f5c6c6; color: #c0392b; font-size: 14px; }
+.product-form { display: flex; flex-direction: column; gap: 20px; }
+.product-form-section { background: #fff; border: 1px solid #e3ead8; border-radius: 16px; padding: 28px; box-shadow: 0 4px 12px #143b1a06; }
+.section-heading { margin-bottom: 20px; }
+.section-heading h2 { font-size: 18px; color: #1a3d24; margin: 0 0 4px; }
+.section-heading p { color: #7a8c7c; font-size: 13px; margin: 0; }
+.product-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 14px; }
+.product-form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.product-form-group label { font-size: 13px; font-weight: 700; color: #3a5e34; }
+.product-form-group input, .product-form-group select, .product-form-group textarea { border: 1.5px solid #dce5d8; border-radius: 10px; padding: 10px 14px; font-size: 14px; font-family: inherit; background: #fafdf7; transition: border-color .18s; outline: none; resize: vertical; }
+.product-form-group input:focus, .product-form-group select:focus, .product-form-group textarea:focus { border-color: #3d7a2e; }
+.image-upload-box { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border: 2px dashed #b8d9a0; border-radius: 14px; padding: 32px; cursor: pointer; background: #f8fcf4; transition: border-color .18s, background .18s; min-height: 160px; }
+.image-upload-box:hover { border-color: #4a9640; background: #eef8e4; }
+.image-preview { max-width: 300px; max-height: 200px; border-radius: 10px; object-fit: contain; }
+.upload-icon { font-size: 32px; color: #5a9948; }
+.image-upload-box strong { color: #2c5a25; font-size: 15px; }
+.image-upload-box span { color: #7a8c7c; font-size: 12px; }
+.qa-block { border: 1.5px solid #e2ead8; border-radius: 14px; padding: 20px; margin-bottom: 16px; background: #fafdf7; }
+.qa-block-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.qa-index { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #2d6b38, #4a9640); color: #fff; font-size: 13px; font-weight: 700; }
+.qa-remove { border: 1px solid #f5c6c6; background: #fff0f0; color: #c0392b; border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.qa-add-btn { width: 100%; padding: 13px; border: 2px dashed #b8d9a0; border-radius: 12px; background: transparent; color: #3d7a2e; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .18s; }
+.qa-add-btn:hover { background: #eef8e4; }
+.checkbox-row { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #3a5e34; cursor: pointer; }
+.product-form-actions { display: flex; gap: 14px; padding: 20px 0 0; }
+.save-product-button { flex: 1; padding: 14px; border: 0; border-radius: 10px; background: linear-gradient(135deg, #1a3d24, #2f7a3d); color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; transition: opacity .18s; }
+.save-product-button:disabled { opacity: .6; cursor: not-allowed; }
+.cancel-product-button { padding: 14px 24px; border: 1.5px solid #dce5d8; border-radius: 10px; background: #fff; color: #4a6b52; font-size: 14px; font-weight: 700; cursor: pointer; }
+@media (max-width: 768px) { .product-form-row { grid-template-columns: 1fr; } }

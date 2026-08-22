@@ -1,0 +1,363 @@
+.edit-product-page {
+  width: 100%;
+}
+
+.edit-product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.edit-product-header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.edit-product-header p {
+  color: #6b7280;
+}
+
+.back-products-button {
+  border: none;
+  background: #f3f4f6;
+  color: #374151;
+  border-radius: 8px;
+  padding: 11px 18px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.back-products-button:hover {
+  background: #e5e7eb;
+}
+
+.product-success-message {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.edit-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.edit-product-section {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.edit-section-heading {
+  margin-bottom: 24px;
+}
+
+.edit-section-heading h2 {
+  font-size: 19px;
+  margin-bottom: 6px;
+}
+
+.edit-section-heading p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.edit-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.edit-form-group:last-child {
+  margin-bottom: 0;
+}
+
+.edit-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.edit-form-group input {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.edit-form-group input:focus {
+  border-color: #65a30d;
+  box-shadow: 0 0 0 2px rgba(101, 163, 13, 0.1);
+}
+
+/* Images */
+
+.edit-image-upload-box {
+  min-height: 160px;
+  border: 2px dashed #d1d5db;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.edit-image-upload-box:hover {
+  border-color: #65a30d;
+  background: #f7fee7;
+}
+
+.edit-upload-icon {
+  font-size: 34px;
+  color: #65a30d;
+}
+
+.edit-image-gallery {
+  margin-top: 20px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.edit-image-card {
+  position: relative;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.edit-image-card img {
+  width: 100%;
+  height: 180px;
+  display: block;
+  object-fit: cover;
+}
+
+.edit-main-image-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+
+  background: #65a30d;
+  color: #ffffff;
+
+  padding: 5px 9px;
+  border-radius: 5px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.edit-image-actions {
+  display: flex;
+  gap: 6px;
+  padding: 9px;
+}
+
+.edit-image-actions button {
+  flex: 1;
+  border: none;
+  background: #f3f4f6;
+  border-radius: 5px;
+  padding: 8px 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.edit-image-actions button:hover {
+  background: #e5e7eb;
+}
+
+.edit-image-actions .remove-edit-image {
+  color: #dc2626;
+}
+
+/* Marathi content */
+
+.edit-content-editor textarea {
+  width: 100%;
+  min-height: 450px;
+
+  padding: 18px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  font-size: 16px;
+  line-height: 1.8;
+
+  font-family:
+    "Noto Sans Devanagari",
+    "Nirmala UI",
+    Arial,
+    sans-serif;
+
+  resize: vertical;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.edit-content-editor textarea:focus {
+  border-color: #65a30d;
+  box-shadow: 0 0 0 2px rgba(101, 163, 13, 0.1);
+}
+
+.edit-word-counter {
+  text-align: right;
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+/* Settings */
+
+.edit-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.edit-checkbox-row input {
+  width: 17px;
+  height: 17px;
+  accent-color: #65a30d;
+}
+
+.display-order {
+  max-width: 300px;
+  margin-top: 20px;
+}
+
+/* Actions */
+
+.edit-product-actions {
+  display: flex;
+  gap: 12px;
+  padding-bottom: 30px;
+}
+
+.update-product-button,
+.cancel-edit-button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.update-product-button {
+  background: #65a30d;
+  color: #ffffff;
+}
+
+.update-product-button:hover {
+  background: #4d7c0f;
+}
+
+.cancel-edit-button {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.cancel-edit-button:hover {
+  background: #e5e7eb;
+}
+
+/* Not found */
+
+.edit-product-not-found {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 50px;
+  text-align: center;
+}
+
+.edit-product-not-found h1 {
+  margin-bottom: 10px;
+}
+
+.edit-product-not-found p {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.edit-product-not-found button {
+  border: none;
+  background: #65a30d;
+  color: #ffffff;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .edit-image-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .edit-product-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .back-products-button {
+    width: 100%;
+  }
+
+  .edit-image-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .edit-product-section {
+    padding: 20px;
+  }
+
+  .edit-content-editor textarea {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 500px) {
+  .edit-image-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .edit-product-actions {
+    flex-direction: column;
+  }
+
+  .update-product-button,
+  .cancel-edit-button {
+    width: 100%;
+  }
+}
